@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import styled from 'styled-components';
 import { motion } from 'framer-motion';
 import { heroData } from '../data';
-import profilePic from '../assets/profile.jpg';
+import profilePic from '../assets/profile.jpeg';
 
 const Section = styled.section`
   height: 100vh;
