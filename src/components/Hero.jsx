@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import styled from 'styled-components';
 import { motion } from 'framer-motion';
 import { heroData } from '../data';
+import profilePic from '../assets/profile.jpg';
 
 const Section = styled.section`
   height: 100vh;
@@ -132,7 +133,8 @@ const ProfileImg = styled.div`
   height: 350px;
   background: #333; /* Placeholder Color */
   border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; /* Organic Blob Shape */
-  background-image: url('/profile.jpeg');
+/* CHANGE THIS LINE: */
+background-image: url(${profilePic});
   background-size: cover;
   background-position: center;
   border: 4px solid var(--glass-border);
